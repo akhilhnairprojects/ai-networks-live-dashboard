@@ -412,5 +412,74 @@
       "Logistics & Transportation": 17,
       "Professional Services": 9
     }
+  },
+  {
+    "month": "2026-12",
+    "refresh_number": 7,
+    "total_articles": 1414,
+    "topic_totals": {
+      "Market Sizing & Spend": 160,
+      "AIOps / Autonomous Networks": 111,
+      "AI Back-End / GPU Fabric": 91,
+      "Adoption Barriers & Skills": 113,
+      "Private / Sovereign AI": 103,
+      "Power & Sustainability": 261,
+      "High-Speed Optics": 103,
+      "Ethernet vs NVLink (Scale-up)": 23,
+      "Vendor Product Launch": 133,
+      "Network Security (Zero-Trust)": 194,
+      "Network Observability": 76,
+      "NaaS / Cloud Connectivity": 53,
+      "Competitive / M&A": 92
+    },
+    "keyword_counts": {
+      "AI infrastructure": 96,
+      "data center": 313,
+      "hyperscaler": 13,
+      "GPU": 31,
+      "Ethernet": 8,
+      "scale-up": 10,
+      "SONiC": 0,
+      "NVLink": 2,
+      "AIOps": 7,
+      "agentic": 55,
+      "network observability": 5,
+      "800G": 16,
+      "NaaS": 5,
+      "PCF": 1,
+      "multi-cloud": 5,
+      "private AI": 8,
+      "sovereign": 38,
+      "zero-trust": 21,
+      "liquid cooling": 41,
+      "Mist": 0
+    },
+    "vendor_counts": {
+      "Cisco": 34,
+      "Juniper": 1,
+      "HPE/Juniper": 1,
+      "Arista": 12,
+      "NVIDIA": 90,
+      "Lumen": 26,
+      "AT&T": 5,
+      "Verizon": 5,
+      "NTT DATA": 1,
+      "Orange Business": 0,
+      "Equinix": 6,
+      "Tata Communications": 0,
+      "Microsoft": 31,
+      "Google": 14
+    },
+    "industry_counts": {
+      "Technology": 14,
+      "Financial Services": 16,
+      "Healthcare": 8,
+      "Manufacturing & Industrial": 30,
+      "Retail & Consumer": 5,
+      "Energy & Utilities": 5,
+      "Media & Entertainment": 2,
+      "Logistics & Transportation": 12,
+      "Professional Services": 7
+    }
   }
 ]

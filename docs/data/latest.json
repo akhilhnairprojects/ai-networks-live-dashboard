@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-01T13:31:19.138714+00:00",
-  "month": "2026-11",
-  "refresh_number": 6,
+  "generated_at": "2026-12-02T02:47:41.176261+00:00",
+  "month": "2026-12",
+  "refresh_number": 7,
   "data_status": "live",
   "heatmap": [
     {
@@ -12,57 +12,57 @@
     {
       "topic": "Market Sizing & Spend",
       "source_type": "Industry News",
-      "count": 136
+      "count": 156
     },
     {
       "topic": "Market Sizing & Spend",
       "source_type": "Market Research",
-      "count": 0
+      "count": 1
     },
     {
       "topic": "Market Sizing & Spend",
       "source_type": "Vendor (Primary)",
-      "count": 0
+      "count": 2
     },
     {
       "topic": "AIOps / Autonomous Networks",
       "source_type": "Analyst Report",
-      "count": 1
-    },
-    {
-      "topic": "AIOps / Autonomous Networks",
-      "source_type": "Industry News",
-      "count": 170
-    },
-    {
-      "topic": "AIOps / Autonomous Networks",
-      "source_type": "Market Research",
       "count": 0
     },
     {
       "topic": "AIOps / Autonomous Networks",
-      "source_type": "Vendor (Primary)",
-      "count": 14
-    },
-    {
-      "topic": "AI Back-End / GPU Fabric",
-      "source_type": "Analyst Report",
-      "count": 0
-    },
-    {
-      "topic": "AI Back-End / GPU Fabric",
       "source_type": "Industry News",
-      "count": 110
+      "count": 103
     },
     {
-      "topic": "AI Back-End / GPU Fabric",
+      "topic": "AIOps / Autonomous Networks",
       "source_type": "Market Research",
       "count": 1
     },
     {
+      "topic": "AIOps / Autonomous Networks",
+      "source_type": "Vendor (Primary)",
+      "count": 7
+    },
+    {
+      "topic": "AI Back-End / GPU Fabric",
+      "source_type": "Analyst Report",
+      "count": 0
+    },
+    {
+      "topic": "AI Back-End / GPU Fabric",
+      "source_type": "Industry News",
+      "count": 89
+    },
+    {
+      "topic": "AI Back-End / GPU Fabric",
+      "source_type": "Market Research",
+      "count": 0
+    },
+    {
       "topic": "AI Back-End / GPU Fabric",
       "source_type": "Vendor (Primary)",
-      "count": 9
+      "count": 2
     },
     {
       "topic": "Adoption Barriers & Skills",
@@ -72,7 +72,7 @@
     {
       "topic": "Adoption Barriers & Skills",
       "source_type": "Industry News",
-      "count": 168
+      "count": 109
     },
     {
       "topic": "Adoption Barriers & Skills",
@@ -81,30 +81,30 @@
     },
     {
       "topic": "Adoption Barriers & Skills",
-      "source_type": "Vendor (Primary)",
-      "count": 5
-    },
-    {
-      "topic": "Private / Sovereign AI",
-      "source_type": "Analyst Report",
-      "count": 0
-    },
-    {
-      "topic": "Private / Sovereign AI",
-      "source_type": "Industry News",
-      "count": 131
-    },
-    {
-      "topic": "Private / Sovereign AI",
-      "source_type": "Market Research",
-      "count": 0
-    },
-    {
-      "topic": "Private / Sovereign AI",
       "source_type": "Vendor (Primary)",
       "count": 3
     },
     {
+      "topic": "Private / Sovereign AI",
+      "source_type": "Analyst Report",
+      "count": 0
+    },
+    {
+      "topic": "Private / Sovereign AI",
+      "source_type": "Industry News",
+      "count": 96
+    },
+    {
+      "topic": "Private / Sovereign AI",
+      "source_type": "Market Research",
+      "count": 1
+    },
+    {
+      "topic": "Private / Sovereign AI",
+      "source_type": "Vendor (Primary)",
+      "count": 6
+    },
+    {
       "topic": "Power & Sustainability",
       "source_type": "Analyst Report",
       "count": 0
@@ -112,17 +112,17 @@
     {
       "topic": "Power & Sustainability",
       "source_type": "Industry News",
-      "count": 201
+      "count": 252
     },
     {
       "topic": "Power & Sustainability",
       "source_type": "Market Research",
-      "count": 0
+      "count": 3
     },
     {
       "topic": "Power & Sustainability",
       "source_type": "Vendor (Primary)",
-      "count": 2
+      "count": 6
     },
     {
       "topic": "High-Speed Optics",
@@ -132,7 +132,7 @@
     {
       "topic": "High-Speed Optics",
       "source_type": "Industry News",
-      "count": 108
+      "count": 99
     },
     {
       "topic": "High-Speed Optics",
@@ -142,7 +142,7 @@
     {
       "topic": "High-Speed Optics",
       "source_type": "Vendor (Primary)",
-      "count": 2
+      "count": 3
     },
     {
       "topic": "Ethernet vs NVLink (Scale-up)",
@@ -152,7 +152,7 @@
     {
       "topic": "Ethernet vs NVLink (Scale-up)",
       "source_type": "Industry News",
-      "count": 38
+      "count": 21
     },
     {
       "topic": "Ethernet vs NVLink (Scale-up)",
@@ -162,62 +162,62 @@
     {
       "topic": "Ethernet vs NVLink (Scale-up)",
       "source_type": "Vendor (Primary)",
-      "count": 4
+      "count": 2
     },
     {
       "topic": "Vendor Product Launch",
       "source_type": "Analyst Report",
-      "count": 0
-    },
-    {
-      "topic": "Vendor Product Launch",
-      "source_type": "Industry News",
-      "count": 65
-    },
-    {
-      "topic": "Vendor Product Launch",
-      "source_type": "Market Research",
       "count": 1
     },
     {
       "topic": "Vendor Product Launch",
-      "source_type": "Vendor (Primary)",
-      "count": 20
-    },
-    {
-      "topic": "Network Security (Zero-Trust)",
-      "source_type": "Analyst Report",
-      "count": 0
-    },
-    {
-      "topic": "Network Security (Zero-Trust)",
       "source_type": "Industry News",
-      "count": 120
+      "count": 109
     },
     {
-      "topic": "Network Security (Zero-Trust)",
+      "topic": "Vendor Product Launch",
       "source_type": "Market Research",
-      "count": 2
+      "count": 0
+    },
+    {
+      "topic": "Vendor Product Launch",
+      "source_type": "Vendor (Primary)",
+      "count": 23
     },
     {
       "topic": "Network Security (Zero-Trust)",
-      "source_type": "Vendor (Primary)",
-      "count": 11
-    },
-    {
-      "topic": "Network Observability",
       "source_type": "Analyst Report",
       "count": 0
     },
     {
-      "topic": "Network Observability",
+      "topic": "Network Security (Zero-Trust)",
       "source_type": "Industry News",
-      "count": 86
+      "count": 184
     },
     {
-      "topic": "Network Observability",
+      "topic": "Network Security (Zero-Trust)",
       "source_type": "Market Research",
       "count": 1
+    },
+    {
+      "topic": "Network Security (Zero-Trust)",
+      "source_type": "Vendor (Primary)",
+      "count": 9
+    },
+    {
+      "topic": "Network Observability",
+      "source_type": "Analyst Report",
+      "count": 0
+    },
+    {
+      "topic": "Network Observability",
+      "source_type": "Industry News",
+      "count": 60
+    },
+    {
+      "topic": "Network Observability",
+      "source_type": "Market Research",
+      "count": 0
     },
     {
       "topic": "Network Observability",
@@ -227,22 +227,22 @@
     {
       "topic": "NaaS / Cloud Connectivity",
       "source_type": "Analyst Report",
-      "count": 0
-    },
-    {
-      "topic": "NaaS / Cloud Connectivity",
-      "source_type": "Industry News",
-      "count": 80
-    },
-    {
-      "topic": "NaaS / Cloud Connectivity",
-      "source_type": "Market Research",
       "count": 1
     },
     {
       "topic": "NaaS / Cloud Connectivity",
+      "source_type": "Industry News",
+      "count": 43
+    },
+    {
+      "topic": "NaaS / Cloud Connectivity",
+      "source_type": "Market Research",
+      "count": 2
+    },
+    {
+      "topic": "NaaS / Cloud Connectivity",
       "source_type": "Vendor (Primary)",
-      "count": 10
+      "count": 7
     },
     {
       "topic": "Competitive / M&A",
@@ -252,7 +252,7 @@
     {
       "topic": "Competitive / M&A",
       "source_type": "Industry News",
-      "count": 54
+      "count": 92
     },
     {
       "topic": "Competitive / M&A",
@@ -262,512 +262,512 @@
     {
       "topic": "Competitive / M&A",
       "source_type": "Vendor (Primary)",
-      "count": 1
+      "count": 0
     }
   ],
   "topics": [
     {
       "topic": "Market Sizing & Spend",
-      "total": 137,
-      "unique_outlets": 75,
-      "window_days": 35,
-      "threshold": 12,
-      "delta_vs_prev": -119,
-      "bullets": [
-        "Omdia — As enterprise AI spend continues to rise, the PC ecosystem must define the on-device case for hybrid AI - O… (Oct 30)",
-        "BW Businessworld — S&P Revises Meta Outlook As AI Spending Pressures Cash Flow - BW Businessworld (Oct 31)"
-      ],
-      "reasoning": "Value = 137 unique articles from 75 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -119. Leading outlets: Fortune Business Insights, Yahoo Finance, Reuters.",
-      "top_keyword": "data center"
-    },
-    {
-      "topic": "AIOps / Autonomous Networks",
-      "total": 185,
-      "unique_outlets": 109,
+      "total": 160,
+      "unique_outlets": 89,
       "window_days": 35,
       "threshold": 12,
       "delta_vs_prev": 23,
       "bullets": [
-        "McKinsey & Company — Agentic AI in transaction monitoring: How banks can scale AI in compliance - McKinsey & Company (Oct 26)",
-        "The Filipino Times — Ras Al Khaimah expands self-driving taxi trials, launches autonomous vehicle testing facility - The Filipin… (Nov 01)"
+        "IDC | Trusted Tech Intelligence — AI Infrastructure Spending Hits $121.4B in Q2 - IDC | Trusted Tech Intelligence (Nov 06)",
+        "MarketsandMarkets — Data Center as a Service Market Size & Forecast to 2032 - MarketsandMarkets (Dec 01)"
       ],
-      "reasoning": "Value = 185 unique articles from 109 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +23. Leading outlets: Business Wire, The Fast Mode, Fortune Business Insights.",
+      "reasoning": "Value = 160 unique articles from 89 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +23. Leading outlets: Fortune Business Insights, BigGo Finance, Yahoo Finance.",
+      "top_keyword": "data center"
+    },
+    {
+      "topic": "AIOps / Autonomous Networks",
+      "total": 111,
+      "unique_outlets": 80,
+      "window_days": 35,
+      "threshold": 12,
+      "delta_vs_prev": -74,
+      "bullets": [
+        "GlobeNewswire — Kodiak AI Publishes 2026 Voluntary Safety Self-Assessment - GlobeNewswire (Dec 01)",
+        "The Detroit News — ThoughtData Adds Private AI Options and Intelligent Data Masking to Enterprise360 AIOps - The Detroit News (Dec 01)"
+      ],
+      "reasoning": "Value = 111 unique articles from 80 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -74. Leading outlets: Fortune Business Insights, The Fast Mode, Computer Weekly.",
       "top_keyword": "agentic"
     },
     {
       "topic": "AI Back-End / GPU Fabric",
-      "total": 120,
-      "unique_outlets": 76,
+      "total": 91,
+      "unique_outlets": 61,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": 4,
+      "delta_vs_prev": -29,
       "bullets": [
-        "GlobeNewswire — Micas Networks Unveils Three 102.4T Open Ethernet Platforms for AI Factories at OCP Global Summit 2026 - Gl… (Oct 12)",
-        "NeoTeo — Meta Prometheus network hardware: what BAG connects - NeoTeo (Oct 31)"
+        "The Fast Mode — Nokia Selected by Neysa Networks to Deploy AI Data Center Networking Fabric for AMD GPU Cluster in India -… (Dec 01)",
+        "MLQ.ai — 100,000-GPU AI Network BoM, Cost & Value Chain - MLQ.ai (Dec 01)"
       ],
-      "reasoning": "Value = 120 unique articles from 76 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +4. Leading outlets: SDxCentral, The Register, Tech Times.",
+      "reasoning": "Value = 91 unique articles from 61 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -29. Leading outlets: TradingKey, BigGo Finance, Nasscom.",
       "top_keyword": "data center"
     },
     {
       "topic": "Adoption Barriers & Skills",
-      "total": 174,
-      "unique_outlets": 122,
+      "total": 113,
+      "unique_outlets": 78,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": 4,
+      "delta_vs_prev": -61,
       "bullets": [
-        "GlobeNewswire — CTERA Introduces Forward Deployed Engineering to Close the AI Skills Gap and Accelerate Enterprise Deployme… (Oct 06)",
-        "Zprávy Kurzy.cz — Philip R. Lane: AI adoption in Europe - Zprávy Kurzy.cz (Oct 30)"
+        "GlobeNewswire — SANS Holiday Hack Challenge Opens Today with Free, Hands-On - GlobeNewswire (Nov 18)",
+        "China Daily — Rules aim for job-friendly AI growth - China Daily (Dec 02)"
       ],
-      "reasoning": "Value = 174 unique articles from 122 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +4. Leading outlets: TechGig, Network World, Livemint.",
+      "reasoning": "Value = 113 unique articles from 78 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -61. Leading outlets: TechGig, The Futurum Group, Simplilearn.com.",
       "top_keyword": "agentic"
     },
     {
       "topic": "Private / Sovereign AI",
-      "total": 134,
-      "unique_outlets": 75,
+      "total": 103,
+      "unique_outlets": 73,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -32,
+      "delta_vs_prev": -31,
       "bullets": [
-        "EIN News — Trusted Human Context Emerges as a New Infrastructure Requirement for Enterprise AI - EIN News (Nov 01)",
-        "Simply Wall St — What Does Advanced Micro Devices (AMD) Winning A Private AI Build Mean? - Simply Wall St (Nov 01)"
+        "GlobeNewswire — HGS Selects Rackspace Technology for Private AI Infrastructure Powered by AMD - GlobeNewswire (Oct 29)",
+        "Cisco Blogs — Bringing enterprise AI to private data with Cisco and H2O.ai - Cisco Blogs (Dec 01)"
       ],
-      "reasoning": "Value = 134 unique articles from 75 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -32. Leading outlets: Fortune Business Insights, Yahoo Finance, Konsulteer.",
+      "reasoning": "Value = 103 unique articles from 73 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -31. Leading outlets: Fortune Business Insights, Yahoo Finance, TechTarget.",
       "top_keyword": "sovereign"
     },
     {
       "topic": "Power & Sustainability",
-      "total": 203,
-      "unique_outlets": 118,
+      "total": 261,
+      "unique_outlets": 169,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -54,
+      "delta_vs_prev": 58,
       "bullets": [
-        "DW.com — The hidden environmental cost of AI data centers - DW.com (Oct 31)",
-        "Crude Oil Prices Today | OilPrice.com — DARPA Backs Project to Measure AI Energy Use at Every Stage of the Workflow - Crude Oil Prices Today | OilP… (Oct 31)"
+        "GlobeNewswire — Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid coo… (Dec 01)",
+        "MarketsandMarkets — BESS Cooling Market Size, Share & Forecast to 2032 - MarketsandMarkets (Dec 01)"
       ],
-      "reasoning": "Value = 203 unique articles from 118 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -54. Leading outlets: Data Center Frontier, Data Center Dynamics, Refindustry.",
+      "reasoning": "Value = 261 unique articles from 169 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +58. Leading outlets: Data Center Dynamics, Data Center Frontier, ET Datacenters.",
       "top_keyword": "data center"
     },
     {
       "topic": "High-Speed Optics",
-      "total": 111,
-      "unique_outlets": 62,
+      "total": 103,
+      "unique_outlets": 56,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -10,
+      "delta_vs_prev": -8,
       "bullets": [
-        "GlobeNewswire — Celestica Introduces the DS6005 Data Center Switch with Co-Packaged Optics to Enable Power-Efficient AI Fab… (Oct 12)",
-        "Data Centre Solutions — Site-to-Site connectivity is reshaping data centre cabling - Data Centre Solutions (Oct 30)"
+        "GlobeNewswire — Bluebird Fiber Announces Tera-Core™ as Customer Demand Accelerates Beyond Single 400G Connections - GlobeNe… (Nov 02)",
+        "Investing.com — Cisco at UBS technology conference: ai demand reshapes optics strategy - Investing.com (Dec 01)"
       ],
-      "reasoning": "Value = 111 unique articles from 62 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -10. Leading outlets: TradingView, SDxCentral, Simple Tech Trend.",
+      "reasoning": "Value = 103 unique articles from 56 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -8. Leading outlets: TradingView, Yahoo Finance, openPR.com.",
       "top_keyword": "data center"
     },
     {
       "topic": "Ethernet vs NVLink (Scale-up)",
-      "total": 42,
-      "unique_outlets": 31,
+      "total": 23,
+      "unique_outlets": 18,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": 11,
+      "delta_vs_prev": -19,
       "bullets": [
-        "news.lavx.hu — Nvidia's networking revenue now exceeds Cisco's total sales - news.lavx.hu (Oct 31)",
-        "The Register — Backbone of a beast – charting Nvidia's rise to networking titan - The Register (Oct 31)"
+        "MLQ.ai — 100,000-GPU AI Network BoM, Cost & Value Chain - MLQ.ai (Dec 01)",
+        "TradingKey — Arista Networks Inc Stock (ANET) Moved Up by 6.98% on Nov 23: A Full Analysis - TradingKey (Nov 23)"
       ],
-      "reasoning": "Value = 42 unique articles from 31 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +11. Leading outlets: TradingView, remio, SDxCentral.",
+      "reasoning": "Value = 23 unique articles from 18 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -19. Leading outlets: HPCwire, Tech Times, SDxCentral.",
       "top_keyword": "Ethernet"
     },
     {
       "topic": "Vendor Product Launch",
-      "total": 86,
-      "unique_outlets": 59,
+      "total": 133,
+      "unique_outlets": 88,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -88,
+      "delta_vs_prev": 47,
       "bullets": [
-        "GlobeNewswire — Celestica Introduces the DS6005 Data Center Switch with Co-Packaged Optics to Enable Power-Efficient AI Fab… (Oct 12)",
-        "Mashable — Amazon's new Texas AI data center will include massive amounts of air pollution - Mashable (Oct 31)"
+        "McKinsey & Company — Reinventing the channel: How can your partner ecosystem fuel AI growth? - McKinsey & Company (Nov 05)",
+        "NVIDIA Newsroom — NVIDIA and Partners Power Israel’s AI Infrastructure Buildout - NVIDIA Newsroom (Dec 01)"
       ],
-      "reasoning": "Value = 86 unique articles from 59 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -88. Leading outlets: Business Wire, NVIDIA Newsroom, Palo Alto Networks.",
+      "reasoning": "Value = 133 unique articles from 88 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +47. Leading outlets: shattered.io, Business Wire, Newsweek.",
       "top_keyword": "data center"
     },
     {
       "topic": "Network Security (Zero-Trust)",
-      "total": 133,
-      "unique_outlets": 84,
+      "total": 194,
+      "unique_outlets": 116,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -41,
+      "delta_vs_prev": 61,
       "bullets": [
-        "GlobeNewswire — DP World Scales U.S. Data Center Logistics Network as AI Boom Drives Demand for Specialized Supply Chains -… (Oct 20)",
-        "ABC News & Headlines – Australian Broadcasting Corporation — From fridges to nuclear power plants, hackers are gaining control - ABC News & Headlines – Australian Broad… (Nov 01)"
+        "MarketsandMarkets — Data Center as a Service Market Size & Forecast to 2032 - MarketsandMarkets (Dec 01)",
+        "TradingView — Cloudflare Surges 21% in 3 Months: Should You Hold or Fold the Stock? - TradingView (Dec 01)"
       ],
-      "reasoning": "Value = 133 unique articles from 84 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -41. Leading outlets: Network World, Yahoo Finance, The Register.",
-      "top_keyword": "data center"
+      "reasoning": "Value = 194 unique articles from 116 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +61. Leading outlets: Network World, Cybersecurity Insiders, TradingView.",
+      "top_keyword": "zero-trust"
     },
     {
       "topic": "Network Observability",
-      "total": 103,
-      "unique_outlets": 76,
+      "total": 76,
+      "unique_outlets": 48,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -7,
+      "delta_vs_prev": -27,
       "bullets": [
-        "GlobeNewswire — Gigamon Extends the Deep Observability Pipeline for - GlobeNewswire (Oct 20)",
-        "Google Cloud — What’s new in AI infrastructure and orchestration in October - Google Cloud (Oct 31)"
+        "Google Cloud — What’s new in AI infrastructure this month - Google Cloud (Dec 01)",
+        "MIT Technology Review — Raising the stakes for enterprise networks with AI modernization - MIT Technology Review (Dec 01)"
       ],
-      "reasoning": "Value = 103 unique articles from 76 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -7. Leading outlets: Cisco Blogs, Network World, CoreWeave.",
-      "top_keyword": "network observability"
+      "reasoning": "Value = 76 unique articles from 48 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -27. Leading outlets: Business Wire, Google Cloud, Palo Alto Networks.",
+      "top_keyword": "AI infrastructure"
     },
     {
       "topic": "NaaS / Cloud Connectivity",
-      "total": 91,
-      "unique_outlets": 56,
+      "total": 53,
+      "unique_outlets": 39,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -13,
+      "delta_vs_prev": -38,
       "bullets": [
-        "GlobeNewswire — AI in Network Market Surges to $21.52 billion at a CAGR 17.0% by 2032 | Report by MarketsandMarkets™ - Glob… (Oct 26)",
-        "ad-hoc-news.de — Deutsche Telekom's Pipeline Swells With Cloud, AI and Private Network Deals — All Still Short of a - ad-hoc… (Nov 01)"
+        "IDC | Trusted Tech Intelligence — IDC Analyst Hot Takes: What We’re Watching at AWS re:Invent 2026 - IDC | Trusted Tech Intelligence (Dec 01)",
+        "MarketsandMarkets — Data Center as a Service Market Size & Forecast to 2032 - MarketsandMarkets (Dec 01)"
       ],
-      "reasoning": "Value = 91 unique articles from 56 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -13. Leading outlets: Fortune Business Insights, ET Telecom, SDxCentral.",
-      "top_keyword": "NaaS"
+      "reasoning": "Value = 53 unique articles from 39 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -38. Leading outlets: Network World, TechTarget, Fortune Business Insights.",
+      "top_keyword": "multi-cloud"
     },
     {
       "topic": "Competitive / M&A",
-      "total": 55,
-      "unique_outlets": 40,
+      "total": 92,
+      "unique_outlets": 54,
       "window_days": 35,
       "threshold": 12,
-      "delta_vs_prev": -28,
+      "delta_vs_prev": 37,
       "bullets": [
-        "ET Datacenters — Nvidia's networking revenue surpasses Cisco's total revenue in Q2 - ET Datacenters (Nov 01)",
-        "The Times of India — Trai proposes draft framework for responsible use of AI in tele networks - The Times of India (Oct 30)"
+        "Channel Dive — Megaport’s Aryaka acquisition garners partner optimism - Channel Dive (Dec 01)",
+        "CRN Asia — CrowdStrike-Zscaler acquisition puts channel consolidation in the spotlight - CRN Asia (Dec 01)"
       ],
-      "reasoning": "Value = 55 unique articles from 40 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: -28. Leading outlets: Reuters, Light Reading, Fierce Network.",
-      "top_keyword": "AI infrastructure"
+      "reasoning": "Value = 92 unique articles from 54 distinct outlets in the last 35 days (rule: ≥12). Change vs last refresh: +37. Leading outlets: Tracxn, TradingView, TelecomLead.",
+      "top_keyword": "data center"
     }
   ],
   "keywords": [
     {
       "keyword": "AI infrastructure",
       "category": "Market",
-      "count": 71,
-      "delta": -12
+      "count": 96,
+      "delta": 25
     },
     {
       "keyword": "data center",
       "category": "Market",
-      "count": 285,
-      "delta": -87
+      "count": 313,
+      "delta": 28
     },
     {
       "keyword": "hyperscaler",
       "category": "Market",
-      "count": 6,
-      "delta": -10
+      "count": 13,
+      "delta": 7
     },
     {
       "keyword": "GPU",
       "category": "Fabric",
-      "count": 28,
-      "delta": 6
+      "count": 31,
+      "delta": 3
     },
     {
       "keyword": "Ethernet",
       "category": "Fabric",
-      "count": 19,
-      "delta": 16
+      "count": 8,
+      "delta": -11
     },
     {
       "keyword": "scale-up",
       "category": "Fabric",
-      "count": 17,
-      "delta": 12
+      "count": 10,
+      "delta": -7
     },
     {
       "keyword": "SONiC",
       "category": "Fabric",
-      "count": 3,
-      "delta": 3
+      "count": 0,
+      "delta": -3
     },
     {
       "keyword": "NVLink",
       "category": "Fabric",
-      "count": 1,
-      "delta": -10
+      "count": 2,
+      "delta": 1
     },
     {
       "keyword": "AIOps",
       "category": "Operations",
-      "count": 13,
-      "delta": 9
+      "count": 7,
+      "delta": -6
     },
     {
       "keyword": "agentic",
       "category": "Operations",
-      "count": 71,
-      "delta": -2
+      "count": 55,
+      "delta": -16
     },
     {
       "keyword": "network observability",
       "category": "Operations",
-      "count": 12,
-      "delta": -1
+      "count": 5,
+      "delta": -7
     },
     {
       "keyword": "800G",
       "category": "Optics",
-      "count": 15,
-      "delta": -13
+      "count": 16,
+      "delta": 1
     },
     {
       "keyword": "NaaS",
       "category": "Connectivity",
-      "count": 6,
-      "delta": 4
+      "count": 5,
+      "delta": -1
     },
     {
       "keyword": "PCF",
       "category": "Connectivity",
-      "count": 0,
-      "delta": 0
+      "count": 1,
+      "delta": 1
     },
     {
       "keyword": "multi-cloud",
       "category": "Connectivity",
-      "count": 4,
-      "delta": -4
+      "count": 5,
+      "delta": 1
     },
     {
       "keyword": "private AI",
       "category": "Strategy",
-      "count": 12,
-      "delta": -2
+      "count": 8,
+      "delta": -4
     },
     {
       "keyword": "sovereign",
       "category": "Strategy",
-      "count": 41,
-      "delta": -23
+      "count": 38,
+      "delta": -3
     },
     {
       "keyword": "zero-trust",
       "category": "Security",
-      "count": 13,
-      "delta": -14
+      "count": 21,
+      "delta": 8
     },
     {
       "keyword": "liquid cooling",
       "category": "Power",
-      "count": 21,
-      "delta": 1
+      "count": 41,
+      "delta": 20
     },
     {
       "keyword": "Mist",
       "category": "Vendor",
-      "count": 1,
-      "delta": 1
+      "count": 0,
+      "delta": -1
     }
   ],
   "vendors": [
     {
       "vendor": "Cisco",
       "category": "Networking vendor",
-      "count": 60,
-      "delta": 18
+      "count": 34,
+      "delta": -26
     },
     {
       "vendor": "Juniper",
       "category": "Networking vendor",
-      "count": 3,
-      "delta": 1
+      "count": 1,
+      "delta": -2
     },
     {
       "vendor": "HPE/Juniper",
       "category": "Networking vendor",
-      "count": 0,
-      "delta": -1
+      "count": 1,
+      "delta": 1
     },
     {
       "vendor": "Arista",
       "category": "Networking vendor",
-      "count": 14,
-      "delta": 8
+      "count": 12,
+      "delta": -2
     },
     {
       "vendor": "NVIDIA",
       "category": "Silicon / fabric",
-      "count": 113,
-      "delta": 15
+      "count": 90,
+      "delta": -23
     },
     {
       "vendor": "Lumen",
       "category": "Telco / NSP",
-      "count": 22,
-      "delta": 3
+      "count": 26,
+      "delta": 4
     },
     {
       "vendor": "AT&T",
       "category": "Telco / NSP",
-      "count": 1,
-      "delta": -4
+      "count": 5,
+      "delta": 4
     },
     {
       "vendor": "Verizon",
       "category": "Telco / NSP",
       "count": 5,
-      "delta": 3
+      "delta": 0
     },
     {
       "vendor": "NTT DATA",
       "category": "Telco / NSP",
-      "count": 9,
-      "delta": 7
+      "count": 1,
+      "delta": -8
     },
     {
       "vendor": "Orange Business",
       "category": "Telco / NSP",
-      "count": 1,
+      "count": 0,
       "delta": -1
     },
     {
       "vendor": "Equinix",
       "category": "Data center / interconnect",
-      "count": 4,
-      "delta": -5
+      "count": 6,
+      "delta": 2
     },
     {
       "vendor": "Tata Communications",
       "category": "Telco / NSP (baseline)",
-      "count": 1,
-      "delta": 1
+      "count": 0,
+      "delta": -1
     },
     {
       "vendor": "Microsoft",
       "category": "Hyperscaler",
-      "count": 25,
-      "delta": -12
+      "count": 31,
+      "delta": 6
     },
     {
       "vendor": "Google",
       "category": "Hyperscaler",
-      "count": 13,
-      "delta": 10
+      "count": 14,
+      "delta": 1
     }
   ],
   "industries": [
     {
       "industry": "Technology",
-      "count": 7,
-      "delta": -5
+      "count": 14,
+      "delta": 7
     },
     {
       "industry": "Financial Services",
-      "count": 21,
-      "delta": 0
+      "count": 16,
+      "delta": -5
     },
     {
       "industry": "Healthcare",
-      "count": 6,
-      "delta": -6
+      "count": 8,
+      "delta": 2
     },
     {
       "industry": "Manufacturing & Industrial",
-      "count": 34,
-      "delta": 8
+      "count": 30,
+      "delta": -4
     },
     {
       "industry": "Retail & Consumer",
-      "count": 2,
-      "delta": -1
+      "count": 5,
+      "delta": 3
     },
     {
       "industry": "Energy & Utilities",
-      "count": 3,
-      "delta": -4
+      "count": 5,
+      "delta": 2
     },
     {
       "industry": "Media & Entertainment",
       "count": 2,
-      "delta": 2
+      "delta": 0
     },
     {
       "industry": "Logistics & Transportation",
-      "count": 17,
-      "delta": 5
+      "count": 12,
+      "delta": -5
     },
     {
       "industry": "Professional Services",
-      "count": 9,
-      "delta": 4
+      "count": 7,
+      "delta": -2
     }
   ],
   "trends": [
     {
       "rank": 1,
       "trend": "Power & Sustainability",
-      "description": "203 articles across 118 outlets this window; leading theme: data center.",
-      "evidence": "DW.com — The hidden environmental cost of AI data centers - DW.com (Oct 31)"
+      "description": "261 articles across 169 outlets this window; leading theme: data center.",
+      "evidence": "GlobeNewswire — Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid coo… (Dec 01)"
     },
     {
       "rank": 2,
-      "trend": "AIOps / Autonomous Networks",
-      "description": "185 articles across 109 outlets this window; leading theme: agentic.",
-      "evidence": "McKinsey & Company — Agentic AI in transaction monitoring: How banks can scale AI in compliance - McKinsey & Company (Oct 26)"
+      "trend": "Network Security (Zero-Trust)",
+      "description": "194 articles across 116 outlets this window; leading theme: zero-trust.",
+      "evidence": "MarketsandMarkets — Data Center as a Service Market Size & Forecast to 2032 - MarketsandMarkets (Dec 01)"
     },
     {
       "rank": 3,
-      "trend": "Adoption Barriers & Skills",
-      "description": "174 articles across 122 outlets this window; leading theme: agentic.",
-      "evidence": "GlobeNewswire — CTERA Introduces Forward Deployed Engineering to Close the AI Skills Gap and Accelerate Enterprise Deployme… (Oct 06)"
+      "trend": "Market Sizing & Spend",
+      "description": "160 articles across 89 outlets this window; leading theme: data center.",
+      "evidence": "IDC | Trusted Tech Intelligence — AI Infrastructure Spending Hits $121.4B in Q2 - IDC | Trusted Tech Intelligence (Nov 06)"
     },
     {
       "rank": 4,
-      "trend": "Market Sizing & Spend",
-      "description": "137 articles across 75 outlets this window; leading theme: data center.",
-      "evidence": "Omdia — As enterprise AI spend continues to rise, the PC ecosystem must define the on-device case for hybrid AI - O… (Oct 30)"
+      "trend": "Vendor Product Launch",
+      "description": "133 articles across 88 outlets this window; leading theme: data center.",
+      "evidence": "McKinsey & Company — Reinventing the channel: How can your partner ecosystem fuel AI growth? - McKinsey & Company (Nov 05)"
     },
     {
       "rank": 5,
-      "trend": "Private / Sovereign AI",
-      "description": "134 articles across 75 outlets this window; leading theme: sovereign.",
-      "evidence": "EIN News — Trusted Human Context Emerges as a New Infrastructure Requirement for Enterprise AI - EIN News (Nov 01)"
+      "trend": "Adoption Barriers & Skills",
+      "description": "113 articles across 78 outlets this window; leading theme: agentic.",
+      "evidence": "GlobeNewswire — SANS Holiday Hack Challenge Opens Today with Free, Hands-On - GlobeNewswire (Nov 18)"
     },
     {
       "rank": 6,
-      "trend": "Network Security (Zero-Trust)",
-      "description": "133 articles across 84 outlets this window; leading theme: data center.",
-      "evidence": "GlobeNewswire — DP World Scales U.S. Data Center Logistics Network as AI Boom Drives Demand for Specialized Supply Chains -… (Oct 20)"
+      "trend": "AIOps / Autonomous Networks",
+      "description": "111 articles across 80 outlets this window; leading theme: agentic.",
+      "evidence": "GlobeNewswire — Kodiak AI Publishes 2026 Voluntary Safety Self-Assessment - GlobeNewswire (Dec 01)"
     },
     {
       "rank": 7,
-      "trend": "AI Back-End / GPU Fabric",
-      "description": "120 articles across 76 outlets this window; leading theme: data center.",
-      "evidence": "GlobeNewswire — Micas Networks Unveils Three 102.4T Open Ethernet Platforms for AI Factories at OCP Global Summit 2026 - Gl… (Oct 12)"
+      "trend": "Private / Sovereign AI",
+      "description": "103 articles across 73 outlets this window; leading theme: sovereign.",
+      "evidence": "GlobeNewswire — HGS Selects Rackspace Technology for Private AI Infrastructure Powered by AMD - GlobeNewswire (Oct 29)"
     },
     {
       "rank": 8,
       "trend": "High-Speed Optics",
-      "description": "111 articles across 62 outlets this window; leading theme: data center.",
-      "evidence": "GlobeNewswire — Celestica Introduces the DS6005 Data Center Switch with Co-Packaged Optics to Enable Power-Efficient AI Fab… (Oct 12)"
+      "description": "103 articles across 56 outlets this window; leading theme: data center.",
+      "evidence": "GlobeNewswire — Bluebird Fiber Announces Tera-Core™ as Customer Demand Accelerates Beyond Single 400G Connections - GlobeNe… (Nov 02)"
     },
     {
       "rank": 9,
-      "trend": "Network Observability",
-      "description": "103 articles across 76 outlets this window; leading theme: network observability.",
-      "evidence": "GlobeNewswire — Gigamon Extends the Deep Observability Pipeline for - GlobeNewswire (Oct 20)"
+      "trend": "Competitive / M&A",
+      "description": "92 articles across 54 outlets this window; leading theme: data center.",
+      "evidence": "Channel Dive — Megaport’s Aryaka acquisition garners partner optimism - Channel Dive (Dec 01)"
     },
     {
       "rank": 10,
-      "trend": "NaaS / Cloud Connectivity",
-      "description": "91 articles across 56 outlets this window; leading theme: NaaS.",
-      "evidence": "GlobeNewswire — AI in Network Market Surges to $21.52 billion at a CAGR 17.0% by 2032 | Report by MarketsandMarkets™ - Glob… (Oct 26)"
+      "trend": "AI Back-End / GPU Fabric",
+      "description": "91 articles across 61 outlets this window; leading theme: data center.",
+      "evidence": "The Fast Mode — Nokia Selected by Neysa Networks to Deploy AI Data Center Networking Fabric for AMD GPU Cluster in India -… (Dec 01)"
     }
   ],
   "totals": {
-    "articles": 1439,
-    "outlets": 538
+    "articles": 1414,
+    "outlets": 588
   }
 }
